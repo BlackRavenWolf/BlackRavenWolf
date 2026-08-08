@@ -1,133 +1,243 @@
 # Hi, I'm Dominique 👋
 
-I'm currently learning **web development and programming**, focusing on building a strong foundation in the core technologies of the web.
+I'm a developer and technical builder working on real-world projects across software development, infrastructure, Linux, automation, and cybersecurity.
 
-My goal is to understand how software works from the ground up by building projects, experimenting with code, and gradually expanding into more advanced topics.
+I learn primarily by building: creating applications, managing servers, experimenting with new technologies, solving problems, and continuously improving the systems and projects I work on.
+
+I also share part of this journey through **Dominique Develops**, where I stream development, infrastructure, cybersecurity, and other technical projects.
 
 ---
 
 # 🚀 Current Focus
 
-Right now I'm studying and practicing:
+My current work and learning focus includes:
 
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-- Basic web application architecture
-
-I focus on **learning by building projects and documenting what I learn**.
-
----
-
-# 🧠 Learning Philosophy
-
-My goal is not just to memorize syntax, but to:
-
-- understand **how code works**
-- learn **how to debug problems**
-- recognize **patterns in programming**
-- build a **personal reference library**
-- grow step by step into a capable developer
-
----
-
-# 📚 Core Learning Repository
-
-## Dev Learning Library
-
-This repository is my **main learning repository**.
-
-It documents my progress while studying programming and contains:
-
-- code examples
-- practice scripts
-- experiments
-- notes and explanations
-- rebuilt exercises from learning platforms
-
-The goal of this repository is to build a **personal programming reference library** while learning how different technologies work.
-
-Repository:
-
-https://github.com/BlackRavenWolf/dev-learning-library
-
----
-
-# 🛠 Projects
-
-## Developer Intelligence Dashboard
-
-A personal **developer resource dashboard** that collects useful developer resources such as news, security sources, documentation, tools, and educational channels in one place.
-
-The dashboard dynamically generates sections using JavaScript from a structured data object.
-
-Live demo:
-
-https://blackravenwolf.github.io/dev-dashboard/
-
-Repository:
-
-https://github.com/BlackRavenWolf/dev-dashboard
-
----
-
-## Linktree Clone
-
-A simple **Linktree-style landing page** created as part of a learning exercise in the Mimo web development course.
-
-The project focuses on practicing:
-
-- HTML structure
-- CSS layout and styling
-- responsive design basics
-
-Live demo:
-
-https://blackravenwolf.github.io/linktree-clone/
-
-Repository:
-
-https://github.com/BlackRavenWolf/linktree-clone
-
----
-
-# 📈 Learning Journey
-
-This GitHub profile documents my **developer learning journey**.
-
-I believe the best way to learn programming is by:
-
-- building projects
-- experimenting with code
-- reading documentation
-- studying how other developers solve problems
-- continuously improving existing projects
-
-More projects will appear here as I continue learning and building.
-
----
-
-# ⚡ Technologies I'm Exploring
-
-Currently working with:
-
-- HTML
-- CSS
-- JavaScript
-
-Planned next steps:
-
-- APIs
+- Full-stack web development
+- TypeScript & JavaScript
+- React & Next.js
 - Node.js
-- databases
-- application architecture
-- web security fundamentals
+- APIs & integrations
+- PostgreSQL & Redis
+- Docker & containerized applications
+- Linux server administration
+- VPS & dedicated server management
+- Virtual machines & virtualization
+- Monitoring & infrastructure
+- Cybersecurity & security testing
+- AI-assisted development
+
+My biggest current project is the **Nexus Community Platform**.
+
+---
+
+# 🌐 Nexus Community Platform
+
+Nexus is a growing ecosystem of tools and services for online communities.
+
+I'm currently developing and expanding components including:
+
+- 🤖 NexusForgeBot
+- 🔐 Nexus Security Network
+- 🎥 Nexus Streamer Bot
+- 🎨 Web dashboards & UI/UX
+- ⚙️ Automation & integrations
+- 🌍 Internationalization & localization
+- 🔐 Security & verification
+- ⚡ APIs
+- 🗄️ Databases
+- 📈 Performance & scalability
+
+The platform continues to grow as new modules, services, and ideas are developed.
+
+---
+
+# 🛠 Tech Stack
+
+## Development
+
+- TypeScript
+- JavaScript
+- React
+- Next.js
+- Node.js
+- HTML5
+- CSS3
+- Java
+- JSON
+- Prisma ORM
+- REST APIs
+- Discord API
+
+## Databases
+
+- PostgreSQL
+- Redis
+
+## Linux & Infrastructure
+
+- Linux Mint
+- Ubuntu Server
+- Kali Linux
+- Docker
+- Docker Compose
+- Caddy
+- Plesk
+- Cloudflare
+- Tailscale
+- DNS
+- SSL/TLS
+- Reverse proxies
+- VPS & dedicated servers
+
+## Virtualization & Server Management
+
+- Virtual Machines
+- Virtual Machine Manager
+- Linux server administration
+- Self-hosting
+- Termius
+- Backup & recovery
+- Deployment
+- Troubleshooting
+
+## Monitoring & Security
+
+- Grafana
+- Netdata
+- Uptime Kuma
+- AIDE
+- OpenVAS
+- Wazuh
+- Security monitoring
+- Vulnerability management
+
+---
+
+# 🔐 Cybersecurity
+
+Cybersecurity is an important part of both my technical work and personal learning journey.
+
+My professional focus is primarily on the **Blue Team** side: securing, monitoring, maintaining, and hardening systems.
+
+In my personal learning environment I'm especially interested in the **Red Team** side and offensive security.
+
+I practice through legal environments such as:
+
+- TryHackMe
+- Hack The Box
+- OverTheWire
+- Capture The Flag challenges
+- My own servers, labs, and virtual machines
+
+All security testing is performed only on systems I own, authorized environments, or legal training platforms.
+
+---
+
+# 🤖 AI-Assisted Development
+
+I use tools such as:
+
+- Claude AI
+- ChatGPT
+
+as part of my development workflow for:
+
+- brainstorming
+- architecture
+- analysis
+- programming
+- debugging
+- documentation
+- code review
+- troubleshooting
+
+AI is a tool in my workflow — changes are still reviewed, tested, and evaluated before being used.
+
+---
+
+# 📚 Learning by Building
+
+I strongly believe in learning through practical work.
+
+My approach is to:
+
+- build real projects
+- experiment with technologies
+- read documentation
+- troubleshoot real problems
+- understand why something works
+- improve existing systems
+- learn from mistakes
+- continuously expand my technical knowledge
+
+My stack keeps evolving as my projects become more advanced.
+
+---
+
+# 📺 Dominique Develops
+
+Through **Dominique Develops**, I share part of my development journey live.
+
+Streams can include:
+
+- software development
+- Nexus development
+- Linux & server management
+- infrastructure
+- Docker & DevOps
+- virtual machines
+- cybersecurity
+- TryHackMe & Hack The Box
+- debugging & troubleshooting
+- new technical projects
+
+🎙️ No spoken commentary  
+🎵 Chill background music  
+💬 Questions are welcome  
+👀 Streams can also be used as background content while working, coding, studying, or gaming.
+
+---
+
+# 🧪 Older Learning Projects
+
+Some repositories on this profile were created earlier in my development journey and are kept as a record of my progress.
+
+These include projects such as:
+
+- Dev Learning Library
+- Developer Intelligence Dashboard
+- Linktree Clone
+
+They show where I started and how my skills and projects have evolved over time.
+
+---
+
+# 📈 What's Next?
+
+I'm continuing to expand my knowledge in:
+
+- software architecture
+- scalable applications
+- APIs & integrations
+- infrastructure
+- networking
+- monitoring
+- automation
+- cybersecurity
+- defensive & offensive security
+
+More projects will appear here as I continue building.
 
 ---
 
 # 📫 About This Profile
 
-This GitHub profile is primarily used to document my **developer learning journey and projects**.
+This GitHub profile contains a mix of:
+
+- active projects
+- experiments
+- learning repositories
+- infrastructure-related work
+- open-source projects when available
 
 ⭐ Thanks for visiting my profile.
